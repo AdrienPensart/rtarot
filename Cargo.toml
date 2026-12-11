@@ -15,7 +15,7 @@ derive-new = "0.7.0"
 itertools = "0.15"
 strum = { version = "0.28", features = ["derive"] }
 indoc = "2.0"
-ordered-float = "5.0.0"
+ordered-float = "5.5.1"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
@@ -32,6 +32,7 @@ fallible_impl_from = "deny"
 wildcard_enum_match_arm = "deny"
 unneeded_field_pattern = "deny"
 fn_params_excessive_bools = "deny"
+used_underscore_items = "allow"
 
 # Decoding the 78 card images at startup is slow unoptimised.
 [profile.dev.package.image]

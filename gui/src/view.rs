@@ -665,8 +665,7 @@ fn hand_panel(game: &mut Game, ui: &mut Ui, textures: &Textures) -> Option<Answe
         .engine
         .deal()
         .and_then(|deal| deal.player(human).ok())
-        .map(|player| player.hand().clone())
-        .unwrap_or_default();
+        .map_or_default(|player| player.hand().clone());
     let mut hand: Vec<Card> = hand
         .iter()
         .filter(|card| !game.discard_pick.contains(card))
